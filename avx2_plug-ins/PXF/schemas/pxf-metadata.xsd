@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--MetaData-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:vc="http://www.w3.org/2007/XMLSchema-versioning" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:dcml="dcmlTypes" elementFormDefault="qualified" attributeFormDefault="unqualified" vc:minVersion="1.1">
+	<xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd"/>
+	<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.w3.org/2001/03/xml.xsd"/>
+	<xs:import namespace="dcmlTypes" schemaLocation="ImfDataTypes.xsd"/>
+	<xs:element name="MetaData" type="MetaDataType"/>
+	<xs:complexType name="MetaDataType">
+		<xs:sequence>
+			<xs:element name="Id" type="dcml:UUIDType"/>
+			<xs:element name="AnnotationText" type="dcml:UserTextType" minOccurs="0"/>
+			<xs:element name="MetaDataItemList">
+				<xs:complexType>
+					<xs:sequence>
+						<xs:element name="MetaDataItem" type="MetaDataItemType" maxOccurs="unbounded"/>
+					</xs:sequence>
+				</xs:complexType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- MetaDataItem -->
+	<xs:element name="MetaDataItem" type="MetaDataItemType"/>
+	<xs:complexType name="MetaDataItemType">
+		<xs:sequence>
+			<xs:element name="Id" type="dcml:UUIDType"/>
+			<xs:element name="Data" type="xs:string" minOccurs="0"/>
+			<xs:element name="UMID" type="xs:string" minOccurs="0"/>
+			<xs:element name="ObjectStoreReference" type="xs:string"/>
+			<xs:element name="AttributeList" minOccurs="0">
+				<xs:complexType>
+					<xs:sequence>
+						<xs:element name="AttributeItem" type="AttributeItemType" maxOccurs="unbounded"/>
+					</xs:sequence>
+				</xs:complexType>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- MetaDataItem -->
+	<xs:element name="AttributeItem" type="AttributeItemType"/>
+	<xs:complexType name="AttributeItemType">
+		<xs:sequence>
+			<xs:element name="Name" type="xs:string"/>
+			<xs:element name="Value" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
+</xs:schema>

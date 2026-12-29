@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Clip Info-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:vc="http://www.w3.org/2007/XMLSchema-versioning" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:dcml="dcmlTypes" elementFormDefault="qualified" attributeFormDefault="unqualified" vc:minVersion="1.1">
+	<xs:import namespace="http://www.w3.org/2000/09/xmldsig#" schemaLocation="http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd"/>
+	<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.w3.org/2001/03/xml.xsd"/>
+	<xs:import namespace="dcmlTypes" schemaLocation="ImfDataTypes.xsd"/>
+	<!-- Clip -->
+	<xs:element name="Clip" type="ClipType"/>
+	<xs:complexType name="ClipType">
+		<xs:sequence>
+			<xs:element name="Id" type="dcml:UUIDType"/>
+			<xs:element name="AssetId" type="dcml:UUIDType"/>
+			<xs:element name="TrackId" type="xs:string"/>
+			<xs:element name="Offset" type="xs:positiveInteger"/>
+			<xs:element name="Length" type="xs:positiveInteger"/>
+		</xs:sequence>
+	</xs:complexType>
+</xs:schema>
