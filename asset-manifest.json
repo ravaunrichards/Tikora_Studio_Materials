@@ -2,5 +2,10 @@
   "schemaVersion": 1,
   "repository": "Tikora_Studio_Materials",
   "assets": [],
-  "policy": "Only original or explicitly licensed assets; no proprietary software binaries or copyrighted media without permission."
+  "policy": "Only original or explicitly licensed assets; no proprietary software binaries or copyrighted media without permission.",
+  "legacyArchive": {
+    "status": "preserved-pending-license-review",
+    "doNotBundle": true,
+    "notes": "Existing Pro Tools manuals, DLLs, controller binaries, .ptxt templates and vendor runtime files are retained as source materials only. They are not TIKORA Studio runtime dependencies."
+  }
 }
