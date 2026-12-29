@@ -4,7 +4,7 @@ The following resources were inspected as part of the Studio integration. Reuse 
 
 ## Main TIKORA application
 Repository: https://github.com/ravaunrichards/Tikora
-- src/MediaVideoEditor.tsx — existing video editing, camera capture, voiceover, trim, looks, aspect ratios, templates, transitions and browser export. Reused in the Music Video workspace.
+- src/MediaVideoEditor.tsx — existing video editing, camera capture, voiceover, trim, looks, aspect ratios, templates, transitions and browser export. Extended with an optional music soundtrack input and reused in the Music Video workspace.
 - src/MediaPhotoEditor.tsx — existing photo crop/aspect and filter editor. Reused in Artwork & Thumbnails.
 - src/AudioLibrary.tsx — authenticated verified audio catalogue and preview. Reused in Sound Library.
 - src/lib/audio-assets.ts — audio catalogue, signed preview/download URLs, asset metadata, license and attribution contract.
@@ -12,6 +12,15 @@ Repository: https://github.com/ravaunrichards/Tikora
 - src/MediaPlayer.tsx — playback/library UI reference; do not replace the professional multitrack editor with a consumer media player.
 - audio-library/ — approved/original/processed/rejected asset lifecycle, categories, attribution, checksums and metadata.
 - supabase/functions/audio-asset-access and audio-catalog-api — existing authenticated audio access and catalogue contracts. Do not duplicate these APIs.
+
+## Current TIKORA Studio source module
+Repository: https://github.com/ravaunrichards/Tikora_Studio
+- src/TikoraStudioFeature.tsx — multitrack audio, recording, trim/fade/timeline placement, per-track EQ, master bus, WAV export, MIDI editing/import/export, project storage, portable JSON/ZIP archives, lyrics and workspace navigation.
+- src/midi-engine.ts — MIDI note scheduling, built-in browser synth/drum voices and Standard MIDI File parsing/export.
+- src/project-archive.ts — dependency-free ZIP writer for structured project delivery.
+- src/course-catalog.ts — original recording, theory, rhythm, vocal, mixing, mastering, video and release lessons.
+- src/StudioRoomViewer.tsx — interactive GLB room viewer with a static preview fallback.
+- src/tikora-studio.css — responsive Studio workspace styling.
 
 ## MixWave
 Repository: https://github.com/ravaunrichards/MixWave
