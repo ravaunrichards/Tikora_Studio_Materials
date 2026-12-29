@@ -1,0 +1,44 @@
+# Existing TIKORA repository reuse register
+
+The following resources were inspected as part of the Studio integration. Reuse only the parts whose purpose and license fit the Studio. Keep each original product boundary intact.
+
+## Main TIKORA application
+Repository: https://github.com/ravaunrichards/Tikora
+- src/MediaVideoEditor.tsx — existing video editing, camera capture, voiceover, trim, looks, aspect ratios, templates, transitions and browser export. Reused in the Music Video workspace.
+- src/MediaPhotoEditor.tsx — existing photo crop/aspect and filter editor. Reused in Artwork & Thumbnails.
+- src/AudioLibrary.tsx — authenticated verified audio catalogue and preview. Reused in Sound Library.
+- src/lib/audio-assets.ts — audio catalogue, signed preview/download URLs, asset metadata, license and attribution contract.
+- src/MediaPublishingStudio.tsx — existing media upload and publishing workflows; keep publishing separate from Studio project editing.
+- src/MediaPlayer.tsx — playback/library UI reference; do not replace the professional multitrack editor with a consumer media player.
+- audio-library/ — approved/original/processed/rejected asset lifecycle, categories, attribution, checksums and metadata.
+- supabase/functions/audio-asset-access and audio-catalog-api — existing authenticated audio access and catalogue contracts. Do not duplicate these APIs.
+
+## MixWave
+Repository: https://github.com/ravaunrichards/MixWave
+- src/audio/DjEngine.ts — Web Audio engine patterns for deck routing, EQ filters, gain, delay, sampler pads, playback lifecycle and output selection. Use as engineering reference or share safe DSP abstractions; do not embed MixWave as the Studio or rename either product.
+- src/audio/dsp.ts — reusable DSP math patterns such as clamping, crossfading and loop position.
+- src/library/SamplerPanel.tsx — sampler pad workflow reference.
+- src/library/AudioDevicesPanel.tsx — audio device selection and capability-gating reference.
+- src/library/SettingsPanel.tsx — audio preferences and control surface patterns.
+
+MixWave remains the separate DJ mixing platform and should retain its own feature identity, library and workflows.
+
+## MixWave_Files
+Repository: https://github.com/ravaunrichards/MixWave_Files
+- Contains XML controller mappings, skin/layout configurations and language/resource files.
+- Treat as compatibility research. Inspect each file's provenance and license before reuse. Do not copy proprietary skins or third-party controller assets without permission.
+- Relevant mapping references include generic MIDI, keyboard, Hercules, Denon, Behringer, KORG and other DJ controller configurations.
+
+## TIKORA original assets
+Repository: https://github.com/ravaunrichards/Tikora_Original_Assets
+- assets/creator-studio/README.md defines source/editable export, manifest, licensing, checksums, preview, QA and integration requirements for original creator/editor assets.
+- Existing 3D prototypes in unrelated categories (GameWave, MeetWave, Academy, gifts, profile) are not studio equipment and must not be repurposed as microphones, consoles or instruments.
+- New studio rooms and equipment require original Blender source, GLB exports, PBR textures, LODs, manifests, preview renders and interaction mapping as specified in 3D_STUDIO_ASSET_SPEC.md.
+
+## TIKORA reference index
+Repository: https://github.com/ravaunrichards/Tikora-References
+- Use the existing category destination and reference inventory to avoid duplicate references.
+- Reference repositories remain maintainer/build inputs, not a public browsing feature.
+
+## Reuse decision
+The first Studio integration reuses the existing video editor, photo editor and authenticated sound library. MixWave's audio engine and controller maps are research inputs. No new Render service, worker, database, storage bucket or independent login was added.
