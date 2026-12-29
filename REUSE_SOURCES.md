@@ -44,6 +44,14 @@ Repository: https://github.com/ravaunrichards/Tikora_Original_Assets
 - Existing 3D prototypes in unrelated categories (GameWave, MeetWave, Academy, gifts, profile) are not studio equipment and must not be repurposed as microphones, consoles or instruments.
 - New studio rooms and equipment require original Blender source, GLB exports, PBR textures, LODs, manifests, preview renders and interaction mapping as specified in 3D_STUDIO_ASSET_SPEC.md.
 
+## Original TIKORA Studio room model
+Repository: https://github.com/ravaunrichards/Tikora_Original_Assets
+- Generator: assets/creator-studio/studio-room/generate_studio_room.py
+- Generated editable Blender source: assets/creator-studio/generated/studio-room/tikora-studio-room.blend
+- Generated glTF binary: assets/creator-studio/generated/studio-room/tikora-studio-room.glb
+- Rendered preview: assets/creator-studio/generated/studio-room/tikora-studio-room-preview.png
+- The model is an original procedural room/equipment visualization. It is loaded in TIKORA Studio through an interactive model viewer with a static preview fallback. The 3D geometry is not a simulation of every physical hardware control.
+
 ## TIKORA reference index
 Repository: https://github.com/ravaunrichards/Tikora-References
 - Use the existing category destination and reference inventory to avoid duplicate references.
