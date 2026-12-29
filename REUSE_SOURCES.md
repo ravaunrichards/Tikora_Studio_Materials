@@ -29,6 +29,15 @@ Repository: https://github.com/ravaunrichards/MixWave_Files
 - Treat as compatibility research. Inspect each file's provenance and license before reuse. Do not copy proprietary skins or third-party controller assets without permission.
 - Relevant mapping references include generic MIDI, keyboard, Hercules, Denon, Behringer, KORG and other DJ controller configurations.
 
+## TIKORA Studio Materials existing archive
+- This repository already contained a large Pro Tools reference archive: keyboard shortcut HTML/CSS, Deck Control help pages, session-template .ptxt files, manuals/PDFs, controller and EUCON/HUI DLLs, IO presets, AVX/PXF plugin binaries, codecs and other vendor runtime files.
+- The archive is preserved in place and inventoried in EXISTING_ARCHIVE_INVENTORY.md. The .ptxt files are binary/proprietary and were not decoded, modified or copied. Vendor DLLs, manuals, templates and plug-in binaries are not TIKORA runtime dependencies; verify rights before any use beyond private research.
+
+## TIKORA Media Player
+Repository: https://github.com/ravaunrichards/Tikora_Media_Player
+- Contains a VLC-derived player/runtime distribution with many codec, audio-filter, audio-output, video-filter and video-output binaries.
+- Treat as a format and media-playback reference. Do not copy DLLs or vendor binaries into Studio or claim VLC plugin compatibility without an explicit licensing and technical integration review.
+
 ## TIKORA original assets
 Repository: https://github.com/ravaunrichards/Tikora_Original_Assets
 - assets/creator-studio/README.md defines source/editable export, manifest, licensing, checksums, preview, QA and integration requirements for original creator/editor assets.
