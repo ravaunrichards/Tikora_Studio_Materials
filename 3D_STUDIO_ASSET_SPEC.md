@@ -37,6 +37,11 @@ Use instancing for repeated knobs and buttons, texture atlases where appropriate
 ## Visual direction
 Original TIKORA industrial design, realistic proportions, physically plausible materials, coherent lighting and readable labels. Reference commercial studio equipment for function and ergonomics only. Do not copy manufacturers' logos, branded product skins or protected artwork.
 
+## Automated source generation
+- Original Blender generator: https://github.com/ravaunrichards/Tikora_Original_Assets/blob/main/assets/creator-studio/studio-room/generate_studio_room.py
+- Build workflow: https://github.com/ravaunrichards/Tikora_Original_Assets/actions/workflows/build-studio-assets.yml
+- The workflow must produce the editable .blend, optimized .glb, rendered PNG preview, manifest and SHA-256 checksums. A successful build alone does not equal visual approval or runtime integration.
+
 ## Acceptance checks
 1. All models open in Blender without missing dependencies.
 2. GLB exports load in the approved runtime.
